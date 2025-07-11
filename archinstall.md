@@ -1,0 +1,30 @@
+Using the archinstall script is the easiest way to set up a new arch system. There are many benefits to doing this part manually rather than using this script, but that's not the point of hyprnosis, which is to make it easy to get into using arch and hyprland. 
+
+The full arch install guide can be found here: https://wiki.archlinux.org/title/Installation_guide
+
+Prerequisites: A bootable installer with the latest archiso image
+
+1. Boot to the installer, once you hit the terminal type archinstall and hit enter to start the script.
+2. Select the options below for archinstall. Multilib repository is required for the hyprnosis script to work and is easiest to add now.
+
+Mirror Selection
+    Region: United States
+    Enable: Multilib (under Optional Repositories)
+
+Disk Configuration
+    Partitioning: Use best effort
+    Filesystem: btrfs
+    Subvolume layout: Default
+    Compression: Enabled
+
+User Setup
+    Set hostname
+    Set root password
+    Create user account
+    Grant sudo (superuser) access
+
+System Settings
+    Audio: PipeWire
+    Timezone: your local region
+    Networking: NetworkManager
+
