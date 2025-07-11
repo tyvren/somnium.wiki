@@ -8,26 +8,26 @@ Prerequisites: A bootable installer with the latest archiso image
 
 2. Select the options below for archinstall. Multilib repository is required for the hyprnosis script to work and is easiest to add now.
 
-Mirror Selection
-    Region: United States
-    Enable: Multilib (under Optional Repositories)
+**Mirror Selection**
+*     Region: choose your region
+*     Enable: Multilib (under Optional Repositories)
 
-Disk Configuration
-    Partitioning: Use best effort
-    Filesystem: btrfs
-    Subvolume layout: Default
-    Compression: Enabled
+**Disk Configuration**
+*     Partitioning: Use best effort
+*     Filesystem: btrfs
+*     Subvolume layout: Default
+*     Compression: Enabled
 
-User Setup
-    Set hostname
-    Set root password
-    Create user account
-    Grant sudo (superuser) access
+**User Setup**
+*     Set hostname
+*     Set root password
+*     Create user account
+*     Grant sudo (superuser) access
 
-System Settings
-    Audio: PipeWire
-    Timezone: your local region
-    Networking: NetworkManager
+**System Settings**
+*     Audio: PipeWire
+*     Timezone: your local region
+*     Networking: NetworkManager
 
 3. Once prompted to chroot into the system you can select No, then reboot your system and log into arch.
 
