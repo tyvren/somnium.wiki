@@ -28,3 +28,6 @@ System Settings
     Timezone: your local region
     Networking: NetworkManager
 
+3. Once prompted to chroot into the system you can select No, then reboot your system and log into arch.
+
+4. Follow the install or quickstart guide to install hyprnosis.
