@@ -5,6 +5,7 @@ The full arch install guide can be found here: https://wiki.archlinux.org/title/
 Prerequisites: A bootable installer with the latest archiso image
 
 1. Boot to the installer, once you hit the terminal type archinstall and hit enter to start the script.
+
 2. Select the options below for archinstall. Multilib repository is required for the hyprnosis script to work and is easiest to add now.
 
 Mirror Selection
