@@ -19,7 +19,7 @@
 
 Development:
 
-Neovim, CLI tools - lsd, git, etc.
+Neovim preconfigured with various plugins
 
 Gaming and overclocking:
 
