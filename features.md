@@ -2,27 +2,29 @@ hyprnosis features:
 
 **Hyprland**
 
-Notification manager - swaync
+1. Notification manager - swaync
 
-Screenshot management - hyprshot (saves to pictures using print screen)
+2. Screenshot management - hyprshot (saves to pictures using print screen)
 
-Power, bluetooth and app menus - wofi
+3. Power, bluetooth and app menus - wofi
 
-Authentication agent (for admin prompts)
+4. Authentication agent (for admin prompts)
 
-Bluetooth, network and audio utilities pre-installed
+5. Bluetooth, network and audio utilities pre-installed
 
-Multiple preconfigured themes and a theme switcher script
+6. Multiple preconfigured themes and a theme switcher script
 
-Modular config - easily create your own configs and themes
+7. Modular config - easily create your own configs and themes
 
 
 **Packages**
+
 Development:
 Neovim
 CLI tools - lsd, git, etc.
 
 Gaming:
+
 Steam
 Heroic Games Launcher
 Discord
