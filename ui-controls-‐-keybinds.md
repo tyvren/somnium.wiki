@@ -6,7 +6,11 @@ SUPER+space = open app launcher
 
 SUPER+enter = open a terminal window
 
-SUPER+c = closes the active window
+SUPER+C = kills the active window
+
+SUPER+F = toggle floating window
+
+SUPER+L = lock session
 
 SUPER+number = opens a specific workspace. workspaces are in order from 1, 2, 3 and so on.
 
@@ -16,6 +20,13 @@ SUPER+arrowkeys = switches active window
 
 ****hyprnosis binds:****
 
-SUPER+t = opens theme switcher
+SUPER+T = opens theme switcher
 
-SUPER+b = opens bluetooth menu
+SUPER+B = opens bluetooth menu
+
+SUPER+G = gaming mode that disables hypridle
+
+SUPER+V = clipboard manager
+
+SUPER+Y = youtube music app
+
