@@ -2,7 +2,7 @@ Hyprland is a keyboard-driven UI so many of the basic actions to use it require 
 
 **Basic hyprland binds:** https://wiki.hypr.land/Configuring/Binds/
 
-SUPER+space = open tray/search menu
+SUPER+space = open app launcher
 
 SUPER+enter = open a terminal window
 
