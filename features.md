@@ -2,7 +2,7 @@
 
 1. Notification manager - swaync
 
-2. Screenshot management - hyprshot (saves to pictures using print screen)
+2. Screenshot and clipboard management
 
 3. Power, bluetooth and app menus - wofi
 
