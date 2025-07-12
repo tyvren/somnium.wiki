@@ -1,6 +1,4 @@
-hyprnosis features:
-
-**Hyprland**
+**Hyprland features**
 
 1. Notification manager - swaync
 
