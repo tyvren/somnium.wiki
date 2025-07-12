@@ -1,4 +1,4 @@
-The hyprnosis installer is a set of bash scripts that preconfigure the hyprland environment with a single command. This section of the wiki walks through this install in more detail.
+**The hyprnosis installer is a set of bash scripts that preconfigure the hyprland environment with a single command. This section of the wiki walks through this install in more detail.**
 
 After completing your fresh arch linux installation and have the multilib repo added, follow the steps below to install hyprnosis:
 
