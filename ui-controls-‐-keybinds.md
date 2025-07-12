@@ -1,4 +1,6 @@
-Hyprland is a keyboard-driven UI so many of the basic actions to use it require some knowledge of keybinds. Hyprland keybinds for hyprnosis are stored in the default hyprland.conf file in .config/hypr/.
+Hyprland and the combination of tools that make up this desktop environment are a primarily keyboard-driven UI and experience, so to use this configuration requires some knowledge of the keybinds and it is encouraged that you modify them to your tastes.
+
+Hyprland keybinds for hyprnosis are stored in the default hyprland.conf file in .config/hypr/.
 
 **Basic hyprland binds:** https://wiki.hypr.land/Configuring/Binds/
 
