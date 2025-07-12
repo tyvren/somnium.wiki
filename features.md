@@ -22,8 +22,10 @@ Development:
 Neovim
 CLI tools - lsd, git, etc.
 
-Gaming:
+Gaming and overclocking:
 
 Steam
 Heroic Games Launcher
 Discord
+OCCT
+Coolercontrol
