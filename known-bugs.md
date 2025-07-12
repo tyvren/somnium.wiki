@@ -1,0 +1,1 @@
+- Bluetooth won't auto-scan via the wofi menu until you start a scan using the GUI. To use the GUI launch the Bluetooth Manager app and click search.
