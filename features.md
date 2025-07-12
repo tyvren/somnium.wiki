@@ -19,13 +19,8 @@
 
 Development:
 
-Neovim
-CLI tools - lsd, git, etc.
+Neovim, CLI tools - lsd, git, etc.
 
 Gaming and overclocking:
 
-Steam
-Heroic Games Launcher
-Discord
-OCCT
-Coolercontrol
+Steam, Heroic Games Launcher, Discord, OCCT, Coolercontrol
