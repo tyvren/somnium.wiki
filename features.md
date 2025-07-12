@@ -20,6 +20,7 @@ hyprnosis features:
 **Packages**
 
 Development:
+
 Neovim
 CLI tools - lsd, git, etc.
 
