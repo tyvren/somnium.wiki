@@ -26,6 +26,7 @@ Prerequisites: A bootable installer with the latest archiso image
 
 **System Settings**
 *     Timezone: your local region
+*     Audio: pipewire
 *     Networking: NetworkManager
 
 3. Once prompted to chroot into the system you can select No, then reboot your system and log into arch.
