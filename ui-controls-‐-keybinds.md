@@ -10,6 +10,10 @@ SUPER+c = closes the active window
 
 SUPER+number = opens a specific workspace. workspaces are in order from 1, 2, 3 and so on.
 
+SUPER+leftclick = lets you drag a window with your mouse
+
+SUPER+arrowkeys = switches active window
+
 ****hyprnosis binds:****
 
 SUPER+t = opens theme switcher
