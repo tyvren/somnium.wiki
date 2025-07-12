@@ -25,7 +25,6 @@ Prerequisites: A bootable installer with the latest archiso image
 *     Grant sudo (superuser) access
 
 **System Settings**
-*     Audio: PipeWire
 *     Timezone: your local region
 *     Networking: NetworkManager
 
