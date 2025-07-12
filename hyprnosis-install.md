@@ -8,7 +8,7 @@ After completing your fresh arch linux installation and have the multilib repo a
 
 2. Enter your sudo password. You will be prompted a few times in the beginning of the installation.
 
-3. Enter your username. This is collected to configure your bash profile for autologin.
+3. Enter your username. This is collected to configure your bash profile for hyprland to load your user profile automatically each time the pc boots.
 
 4. Select a GPU driver. After a few seconds of the script running it will stop and prompt you to select a GPU driver using the 1(AMD) 2(NVIDIA) or 3(Skip) keys to select the driver for your system. This includes all of the packages necessary to make steam function out of the box with most games.
 
