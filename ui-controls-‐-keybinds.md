@@ -1,4 +1,6 @@
-Hyprland and the combination of tools that make up this desktop environment are a primarily keyboard-driven UI and experience, so to use this configuration requires some knowledge of the keybinds and it is encouraged that you modify them to your tastes.
+Hyprland and the combination of tools that make up this desktop environment are a primarily keyboard-driven UI and experience, so to use this configuration can require some knowledge of the keybinds, and it is encouraged that you modify them to your tastes.
+
+The hyprnosis main menu system has some of these commands baked in, such as starting the app launcher, changing themes, and more. Clicking the button with the hyprland logo in the top left of waybar launches this menu.
 
 Hyprland keybinds for hyprnosis are stored in the default hyprland.conf file in .config/hypr/.
 
