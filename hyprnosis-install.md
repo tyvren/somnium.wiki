@@ -1,8 +1,8 @@
 **The hyprnosis installer is a set of bash scripts that preconfigure the hyprland environment with a single command. This section of the wiki walks through this install in more detail.**
 
-After completing your fresh arch linux installation and have the multilib repo added, follow the steps below to install hyprnosis:
+After completing your fresh arch linux installation and have the multilib repo added, follow the steps below to install hyprnosis. If you need help connecting to wifi, visit the wifi section of the wiki to get connected before beginning.
 
-1. Once logged into arch, enter this into your terminal to start hyprnosis: 
+1. Once logged into arch with the new user account you created, enter this into your terminal to start hyprnosis: 
 
 *     bash <(curl -sL https://raw.githubusercontent.com/steve-conrad/hyprnosis/main/boot.sh)
 
