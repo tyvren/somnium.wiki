@@ -12,6 +12,4 @@ After completing your fresh arch linux installation and have the multilib repo a
 
 4. Select a GPU driver. After a few seconds of the script running it will stop and prompt you to select a GPU driver using the 1(AMD) 2(NVIDIA) or 3(Skip) keys to select the driver for your system. This includes all of the packages necessary to make steam function out of the box with most games.
 
-**PRO TIP** - You will encounter some yes/NO prompts during the script execution. Press the Enter key to accept them and progress through the script
-
 The setup should now be complete and hyprland is installed and fully configured!
