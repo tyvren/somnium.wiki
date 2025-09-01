@@ -8,6 +8,9 @@ Prerequisites: A bootable installer with the latest archiso image; **Secureboot 
 
 2. Select the options below for archinstall. Multilib repository is required for the hyprnosis script to work and is easiest to add now.
 
+**Bootloader**
+*     Set to Systemd - this is necessary for auto-login to bypass tty on boot
+
 **Mirror Selection**
 *     Region: choose your region
 *     Enable: Multilib (under Optional Repositories)
