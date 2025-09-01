@@ -16,6 +16,6 @@ Wait for the process to complete and you will be greeted by Hyprlock, which will
 
 --------------------------------------------------------------------------------------------------------------------------------------
 
-**If the AUR is down and the setup fails for any reason, try to re-run the install command again. You may need to delete the hyprnosis config and re-run the install command again if it says it already exists here ~/.config/hyprnosis**
+**If the AUR is down and the setup fails for any reason, try to re-run the install command again. You may need to delete the hyprnosis config first if it says it already exists: ~/.config/hyprnosis**
 
 Command to remove hyprnosis config: sudo rm -r ~/.config/hyprnosis
