@@ -14,6 +14,8 @@ After completing a fresh arch linux installation follow the steps below to insta
 
 Wait for the process to complete and you will be greeted by Hyprlock, which will be your new login and lock screen for Hyprland. Enter your user account password to log in and start using Hyprland!
 
+--------------------------------------------------------------------------------------------------------------------------------------
+
 **If the AUR is down and the setup fails for any reason, try to re-run the install command again. You may need to delete the hyprnosis config and re-run the install command again if it says it already exists here ~/.config/hyprnosis**
 
 Command to remove hyprnosis config: sudo rm -r ~/.config/hyprnosis
