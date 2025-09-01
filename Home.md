@@ -1,6 +1,6 @@
 **Welcome to the hyprnosis wiki!**
 
-My goal with hyprnosis was to create a portable installer for my own config that I could run with a single command, replicating my full configuration. I've recently stumbled upon the omarchy project and was inspired to build my own, but I have some different use cases with my PC including a more gaming and overclocking focus.
+My goal with hyprnosis was to create a portable installer for my own config that I could run with a single command, replicating my full configuration.
 
 **Use the script at your own risk and follow the instructions**
 
