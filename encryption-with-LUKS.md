@@ -1,4 +1,5 @@
 **🔐 Arch Linux + LUKS + TPM2 Auto-Unlock with Clevis**
+
 **1. Find your encrypted partition**
 
 List block devices:
