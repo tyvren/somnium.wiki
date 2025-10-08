@@ -12,4 +12,4 @@ Neovim preconfigured with various plugins
 
 Gaming and overclocking:
 
-Steam, Discord, OCCT, Coolercontrol
+Steam, Discord, OCCT
