@@ -4,7 +4,6 @@
 - Terminal user interface for editing common hyprland configurations
 - Full featured menu system
 
-
 **Packages**
 
 Development:
