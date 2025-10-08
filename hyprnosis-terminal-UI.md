@@ -1,4 +1,4 @@
-**The hyprnosis TUI can be launched in your terminal by typing hyprnosis and pressing enter.**
+**The hyprnosis TUI can be launched by entering hyprnosis in your terminal.**
 
 **Main Menu**
 
