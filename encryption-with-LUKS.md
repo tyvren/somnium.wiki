@@ -4,7 +4,7 @@
 
 List block devices:
 
-lsblk
+ - lsblk
 
 Look for the partition that holds your encrypted root.
 
@@ -16,29 +16,29 @@ That’s the device you’ll use in commands below (replace /dev/nvme0n1p2 if di
 
 From official repos:
 
-sudo pacman -Syu --needed clevis tpm2-tools tpm2-tss base-devel
+ - sudo pacman -Syu --needed clevis tpm2-tools tpm2-tss base-devel
 
 
 From AUR (hook package for mkinitcpio):
 
-yay -S mkinitcpio-clevis-hook
+- yay -S mkinitcpio-clevis-hook
 
 
 **3. Bind TPM2 to your LUKS container**
 
 Replace /dev/nvme0n1p2 with your encrypted partition:
 
-sudo clevis luks bind -d /dev/nvme0n1p2 tpm2 '{}'
-sudo clevis luks list -d /dev/nvme0n1p2
+ - sudo clevis luks bind -d /dev/nvme0n1p2 tpm2 '{}'
+ - sudo clevis luks list -d /dev/nvme0n1p2
 
 **4. Configure mkinitcpio hooks**
 
-Edit /etc/mkinitcpio.conf and set HOOKS like this (order matters):
+ - Edit /etc/mkinitcpio.conf and set HOOKS like this (order matters):
 
-HOOKS=(base udev autodetect microcode modconf kms keyboard keymap consolefont block clevis encrypt filesystems fsck)
+ - HOOKS=(base udev autodetect microcode modconf kms keyboard keymap consolefont block clevis encrypt filesystems fsck)
 
 **5. Rebuild initramfs**
-sudo mkinitcpio -P
+ - sudo mkinitcpio -P
 
 **6. Reboot**
 
