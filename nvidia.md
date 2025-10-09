@@ -1,0 +1,1 @@
+**Nvidia users will need to go into ~/.config/hypr/hyprland.conf and remove the comment # to source the nvidia.conf**
