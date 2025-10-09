@@ -4,14 +4,14 @@ The full arch install guide can be found here: https://wiki.archlinux.org/title/
 
 Prerequisites: A bootable installer with the latest archiso image; **Secureboot must be disabled** in your UEFI. This is mandatory for systemd to be your bootloader.
 
-1. Boot to the installer, once you hit the terminal type archinstall and hit enter to start the script.
+1. Boot to the installer, once you hit the terminal type archinstall and hit enter to start the script
 
-2. Select the options below for archinstall. Multilib repository is required for the hyprnosis script to work and is easiest to add now.
+2. Select the options below for archinstall. Multilib repository is required for the hyprnosis script to work and is easiest to add now
 
 **Bootloader**
-*     Set to Systemd - this should be default (and is necessary for hyprnosis functionality that uses systemd)
+*     Set to Systemd-boot - this should be default (and is necessary for hyprnosis functionality that uses systemd)
 
-**Mirror Selection**
+**Mirrors and Repositories**
 *     Region: choose your region
 *     Enable: Multilib (under Optional Repositories)
 
@@ -21,17 +21,21 @@ Prerequisites: A bootable installer with the latest archiso image; **Secureboot 
 *     Subvolume layout: Default
 *     Compression: Enabled
 
-**User Setup**
+**Authentication**
 *     Set hostname
 *     Set root password
 *     Create user account
 *     Grant sudo (superuser) access
 
-**System Settings**
-*     Timezone: your local region
+**Applications**
 *     Audio: pipewire
-*     Networking: NetworkManager
 
-3. Once prompted to chroot into the system you can select No, then reboot your system and log into arch.
+**Network Configuration**
+*     Use NetworkManager
 
-4. Follow the install or quickstart guide to install hyprnosis.
+**Timezone**
+*     Set your default timezone
+
+3. Once prompted to chroot into the system you can select No, then reboot your system and log into arch with the user account you created during archinstall
+
+4. Follow the install or quickstart guide to install hyprnosis
