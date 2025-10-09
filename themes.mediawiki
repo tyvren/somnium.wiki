@@ -2,7 +2,7 @@
 
 *Hyprnosis unified menu
 
-<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/3ff7dc97-f161-49ad-a414-2a21c755a2df" />
+<img width="3838" height="2160" alt="image" src="https://github.com/user-attachments/assets/b576ab58-b5d0-47f0-93b6-2271de159de3" />
 
 
 *App Launcher
