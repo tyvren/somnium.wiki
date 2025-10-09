@@ -1,15 +1,15 @@
-**Default**
+*Default*
 
-**Hyprnosis unified menu**
+*Hyprnosis unified menu*
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/3ff7dc97-f161-49ad-a414-2a21c755a2df" />
 
 
-**App Launcher**
+*App Launcher*
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/1ec91898-0318-48ac-93e2-9de3587a1d37" />
 
 
-**Mocha**
+*Mocha*
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/28e0a537-383c-4e34-9967-c40fc51a70d7" />
 
