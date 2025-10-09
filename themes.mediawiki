@@ -1,11 +1,9 @@
-*Default
-
-*Hyprnosis unified menu
+*Hyprnosis
 
 <img width="3838" height="2160" alt="image" src="https://github.com/user-attachments/assets/b576ab58-b5d0-47f0-93b6-2271de159de3" />
 
-
 *App Launcher
+
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/1ec91898-0318-48ac-93e2-9de3587a1d37" />
 
 
