@@ -4,7 +4,7 @@ After completing a fresh arch linux installation follow the steps below to insta
 
 1. Once logged into arch with the new user account you created, enter this into your terminal to start hyprnosis: 
 
-*     bash <(curl -sL https://raw.githubusercontent.com/steve-conrad/hyprnosis/main/boot.sh)
+*     bash <(curl -sL https://raw.githubusercontent.com/tyvren/hyprnosis/main/boot.sh)
 
 2. Enter your sudo password. You will be prompted a few times in the beginning of the installation.
 
