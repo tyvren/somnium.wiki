@@ -26,6 +26,8 @@ SUPER+arrowkeys = switches active window
 
 SUPER+T = opens theme switcher
 
+SUPER+SHIFT+T = randomly change wallpaper for selected theme
+
 SUPER+B = opens bluetooth menu
 
 SUPER+G = gaming mode that disables hypridle
