@@ -2,7 +2,8 @@ Majority of the time the temp sensors will work by default, but with some AMD Ry
 
 If waybar's temp module is showing the incorrect CPU temp run this command to enable the sensor: 
 
-sudo modprobe k10temp
+- sudo modprobe k10temp
+
 **the sensor will need to be re-enabled each boot**
 
 
