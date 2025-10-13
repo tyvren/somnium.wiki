@@ -1,8 +1,8 @@
 hyprnosis themes are located here: ~/.config/hyprnosis/themes
 
-**The theme changer script (SUPER+T)** displays the name of any sub-folder of the themes directory and will apply the config files located within that folder by copying them directly to your .config folder, overwriting what's currently in that location to apply the theme. 
+The theme changer script (SUPER+T) displays the name of any sub-folder of the themes directory and will apply the config files located within that folder by copying them directly to your .config folder, overwriting what's currently in that location to apply the theme. 
 
-**To create a new theme:** create a new folder within the themes directory and copy the layout of an existing theme to ensure they have the same file structure. When you're done making changes you can run the theme changer script (SUPER+T) to apply the updated configs.
+To create a new theme: create a new folder within the themes directory and copy the layout of an existing theme to ensure they have the same file structure. When you're done making changes you can run the theme changer script (SUPER+T) to apply the updated configs.
 
 
 
