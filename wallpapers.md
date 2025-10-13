@@ -1,0 +1,11 @@
+**hyprnosis uses Hyprpaper for wallpapers. Wallpapers can be found here: ~/.config/hyprnosis/wallpapers and are divided up into theme subfolders**
+
+Hyprpaper config - ~/.config/hypr/hyprpaper.conf
+Hyprlock config - ~/.config/hypr/hyprlock.conf
+
+* **Cycle between wallpapers using SUPER_SHIFT+T** - this will change to another random wallpaper within your current theme's wallpaper directory and applies to hyprpaper and hyprlock configs.
+
+* Add new wallpapers to a theme - the easiest way is to add image files directly to an existing theme folder. You will then have to navigate to Hyprpaper's config and update the path to the new file name or toggle to the theme using the randomizer to have it apply for you.
+
+* Add a new wallpaper outside of a theme folder - edit hyprpaper.conf and update the file paths to match where your wallpaper image is saved.
+**Keep in mind that if you apply a new theme using the theme selector, your config changes will be overwritten by the newly selected theme.**
