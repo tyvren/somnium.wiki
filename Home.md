@@ -1,6 +1,6 @@
 **Welcome to the hyprnosis wiki!**
 
-My goal with hyprnosis was to create a portable installer for my Arch+Hyprland config that I could run with a single command, replicating my full setup which is mainly for coding and gaming.
+My goal with hyprnosis was to create a portable installer for my Arch+Hyprland config that I could run with a single command, replicating my full setup which is focused around coding and gaming.
 
 **Use the script at your own risk and follow the instructions**
 
