@@ -2,8 +2,9 @@ Majority of the time the temp sensors will work by default, but with some AMD Ry
 
 More info about sensors can be found here: https://wiki.archlinux.org/title/Lm_sensors
 
+**the hyprnosis tui has a tool to help you configure this setting automatically**
 
-**How to update waybar and show the correct CPU temp**
+**How to manually update waybar and show the correct CPU temp**
 
 1. Run the modprobe command **sudo modprobe k10temp** to ensure the sensors are active. This unfortunately does not persist after rebooting.
 2. Run the command below to view all of the hwmon folders related to each sensor and find the one for k10temp.
