@@ -20,4 +20,4 @@
 
 **Configure Menu - Configure various hyprland settings using a helpful guided UI, or manually jump to config file locations**
 
-<img width="838" height="759" alt="image" src="https://github.com/user-attachments/assets/10f96933-5ce3-4989-ad10-cf428259df22" />
+<img width="843" height="823" alt="image" src="https://github.com/user-attachments/assets/bba3bb9a-cfdb-4eb0-b6a5-32236ffbd4e8" />
