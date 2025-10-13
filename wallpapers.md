@@ -11,4 +11,4 @@ Hyprlock config - ~/.config/hypr/hyprlock.conf
 **Keep in mind that if you apply a new theme using the theme selector, your config changes will be overwritten by the newly selected theme.**
 
 
-If you are interested in using .mp4 files or gifs as wallpapers
+If you are interested in using .mp4 files as live wallpapers check out mpvpaper which comes preinstalled. https://github.com/GhostNaN/mpvpaper
