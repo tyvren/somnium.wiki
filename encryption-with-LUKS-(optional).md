@@ -1,6 +1,6 @@
 **If you chose to enable LUKS encryption during the arch setup this guide covers TPM auto-login configuration.**
 
-**🔐 Arch Linux + LUKS + TPM2 Auto-Unlock with Clevis**
+**Arch Linux + LUKS + TPM2 Auto-Unlock with Clevis**
 
 **1. Find your encrypted partition**
 
