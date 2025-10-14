@@ -1,4 +1,4 @@
-hyprnosis uses **Hyprpaper** for wallpapers. Wallpapers can be found here: **~/.config/hyprnosis/wallpapers** and are divided up into theme subfolders
+hyprnosis uses **Hyprpaper** for wallpapers. The hyprnosis main menu has a Wallpaper section which looks for any folder within the wallpapers directory and let's you automatically apply it. The wallpapers directory is located here **~/.config/hyprnosis/wallpapers** and it is recommended to add new wallpapers here under a specific sub-folder. The folders within this directory are named after each theme and tie into other scripts within the ecosystem.
 
 **Hyprpaper config - ~/.config/hypr/hyprpaper.conf**
 **Hyprlock config - ~/.config/hypr/hyprlock.conf**
