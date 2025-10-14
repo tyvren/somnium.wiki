@@ -1,4 +1,6 @@
-hyprnosis uses **Hyprpaper** for wallpapers. The hyprnosis main menu has a Wallpaper section which looks for any folder within the wallpapers directory and let's you automatically apply it. The wallpapers folder is located in **~/.config/hyprnosis/wallpapers** and it is recommended to add new wallpapers under a sub-folder within this directory. The default folders are named after each theme and tie into other scripts within the ecosystem. You are welcome to add your own folders to this location to link them into the existing menus.
+hyprnosis uses **Hyprpaper** for wallpapers. The main menu has a Wallpaper section which looks at any folder in the default wallpapers directory and let's you select an image file to apply to hyprpaper and hyprlock automatically. 
+
+The wallpapers directory is located in **~/.config/hyprnosis/wallpapers** and it is recommended to add new wallpapers under a sub-folder within this folder. The default folders are named after each theme and tie into other scripts within the ecosystem. You are welcome to add your own folders to this location to link them into the wallpaper menu and random wallpaper changer.
 
 **Hyprpaper config - ~/.config/hypr/hyprpaper.conf**
 **Hyprlock config - ~/.config/hypr/hyprlock.conf**
