@@ -1,0 +1,42 @@
+**Useful neovim shortcuts**
+
+**Editing Commands:**
+
+* i - Insert mode before cursor
+* a - Insert mode after cursor
+* A - Insert mode at end of line
+* o - New line below + insert mode
+* O - New line above + insert mode
+* u - Undo last change
+* Ctrl + r - Redo undone change
+* U - Undo all changes on current line
+* . - Repeat last change
+* x - Delete character under cursor
+* dd - Delete current line
+* yy - Yank (copy) current line
+* p - Paste after cursor/line
+* P - Paste before cursor/line
+* :w - Write (save) file
+* :q - Quit
+* :wq or ZZ - Write and quit
+* :q! - Quit without saving
+* :e filename - Edit file
+
+**Telescope plugin:**
+
+* SPACE+ff - fuzzy find a file
+
+**Neotree plugin:**
+
+* H - show hidden files
+* ? - Toggle help menu
+* H - Toggle hidden (dot) files
+* / - Fuzzy finder within Neo-tree
+* R - Refresh the current directory
+* q - Close Neo-tree window
+* Tab - Toggle focus between source panes (if multiple)
+* Esc - Clear filter or close preview
+
+
+
+
