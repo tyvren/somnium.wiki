@@ -36,6 +36,15 @@
 * q - Close Neo-tree window
 * Tab - Toggle focus between source panes (if multiple)
 * Esc - Clear filter or close preview
+* a - Add new file or directory
+* d - Delete file or directory
+* r - Rename file or directory
+* y - Copy file or directory
+* x - Cut file or directory
+* p - Paste copied or cut item here
+* c - Copy filename to clipboard
+* C - Copy relative path to clipboard
+* Y - Copy absolute path to clipboard
 
 
 
