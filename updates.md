@@ -2,6 +2,8 @@ The hyprnosis terminal user interface contains options to update both your syste
 
 Access the hyprnosis TUI by entering the bash alias into your terminal: hyprnosis
 
+**Update Menu**
+
 <img width="811" height="622" alt="image" src="https://github.com/user-attachments/assets/e7fea405-5437-4f95-b6f4-51ba7222a606" />
 
 **Update system**
