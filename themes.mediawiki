@@ -4,33 +4,27 @@ The theme changer script which can be launched within the main menu or SUPER+T d
 
 To create a new theme: create a new folder within the themes directory and copy the layout of an existing theme to ensure they have the same file structure. When you're done making changes you can run the theme changer script (SUPER+T) to apply the updated configs.
 
-*Theme changing
-<img width="910" height="835" alt="image" src="https://github.com/user-attachments/assets/37957ee1-a088-4bbd-8814-a58d82e42458" />
-
 
 *Hyprnosis
 
-<img width="3838" height="2160" alt="image" src="https://github.com/user-attachments/assets/b576ab58-b5d0-47f0-93b6-2271de159de3" />
+<img width="3841" height="2160" alt="image" src="https://github.com/user-attachments/assets/c019ad96-2368-4172-8381-6c08ef7a0802" />
 
 *App Launcher
 
-<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/1ec91898-0318-48ac-93e2-9de3587a1d37" />
+<img width="3843" height="2158" alt="image" src="https://github.com/user-attachments/assets/06182e35-d9f2-44f5-908b-4fe32c113f31" />
 
 
 *Mocha
 
-<img width="3835" height="2152" alt="image" src="https://github.com/user-attachments/assets/0f77d5bc-e844-4f74-967e-4f1c6060e5ab" />
+<img width="3837" height="2161" alt="image" src="https://github.com/user-attachments/assets/a39e1ab0-849e-49d1-b210-502592ae4a3b" />
 
 
-<img width="3838" height="2160" alt="image" src="https://github.com/user-attachments/assets/b6140dd8-290d-411f-b464-fd0cc8a31022" />
+<img width="3841" height="2158" alt="image" src="https://github.com/user-attachments/assets/96878f67-7d76-4c08-a186-a440ac1204bf" />
 
 *Eden
 
 <img width="3835" height="2155" alt="image" src="https://github.com/user-attachments/assets/6fe2f0b6-8b53-46e5-be19-745acba61984" />
 
-*Nord
-
-<img width="3837" height="2155" alt="image" src="https://github.com/user-attachments/assets/f6d8a1ce-f501-4817-989c-7d8abadb3739" />
 
 *Emberforge
 
