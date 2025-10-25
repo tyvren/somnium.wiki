@@ -1,4 +1,4 @@
-Majority of the time the temp sensors will work by default, but with some AMD Ryzen X3D CPUs, they require the k10temp modules to be loaded to see the sensor. This will result in waybar showing the incorrect temp. 
+Majority of the time the temp sensors will work by default, but with some AMD Ryzen X3D CPUs, they require the k10temp modules to be loaded to see the sensor. This will result in waybar showing the incorrect temp if you have that module enabled in your config. 
 
 More info about sensors can be found here: https://wiki.archlinux.org/title/Lm_sensors
 
