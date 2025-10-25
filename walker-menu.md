@@ -14,11 +14,10 @@ https://github.com/abenz1267/walker
 
 **Hotkeys**
 
-SUPER+SPACE - Launch dmenu (apps)
-
-SUPER+ALT+SPACE - Launch Main Menu
-
-i: - Show installed apps in the packages menu. By default it searches arch repo and AUR.
+* Launch Apps - SUPER+SPACE brings up the app launcher. This can also be opened by clicking Apps in the main menu.
+* Calculator - SUPER+SPACE to bring up the app launcher, then type = followed by your calculation. Ex syntax: =5+5
+* Web Search - SUPER+SPACE to bring up the app launcher, then type @ followed by your search text. Ex syntax: @github
+* i: - Show installed apps in the packages menu. By default it searches arch repo and AUR.
 
 
 
