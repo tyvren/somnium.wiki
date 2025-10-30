@@ -15,4 +15,4 @@ The wallpapers directory is located in **~/.config/hyprnosis/wallpapers** and it
 **Keep in mind that if you apply a new theme using the theme selector, your config changes will be overwritten. It is recommended to back up any config files you update in an alternate location such as your own Theme folder.**
 
 
-If you are interested in using .mp4 files as live wallpapers check out mpvpaper which comes preinstalled. https://github.com/GhostNaN/mpvpaper
+If you are interested in using .mp4 files as live wallpapers check out mpvpaper. https://github.com/GhostNaN/mpvpaper
