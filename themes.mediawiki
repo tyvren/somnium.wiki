@@ -7,26 +7,23 @@ To create a new theme: create a new folder within the themes directory and copy 
 
 *Hyprnosis
 
-<img width="3841" height="2160" alt="image" src="https://github.com/user-attachments/assets/c019ad96-2368-4172-8381-6c08ef7a0802" />
-
-*App Launcher
-
-<img width="3843" height="2158" alt="image" src="https://github.com/user-attachments/assets/06182e35-d9f2-44f5-908b-4fe32c113f31" />
-
+<img width="3835" height="2161" alt="2025-10-29-202032_hyprshot" src="https://github.com/user-attachments/assets/0c326cb7-b27e-4eb6-9a76-f20db7a6835c" />
 
 *Mocha
 
-<img width="3837" height="2161" alt="image" src="https://github.com/user-attachments/assets/a39e1ab0-849e-49d1-b210-502592ae4a3b" />
-
-
-<img width="3841" height="2158" alt="image" src="https://github.com/user-attachments/assets/96878f67-7d76-4c08-a186-a440ac1204bf" />
+<img width="3837" height="2161" alt="2025-10-29-202503_hyprshot" src="https://github.com/user-attachments/assets/921afd7a-1a43-426d-8091-387e32a12db3" />
 
 *Eden
 
-<img width="3835" height="2155" alt="image" src="https://github.com/user-attachments/assets/6fe2f0b6-8b53-46e5-be19-745acba61984" />
-
+<img width="3841" height="2160" alt="2025-10-29-200924_hyprshot" src="https://github.com/user-attachments/assets/cd14c65a-23b2-4882-8a2e-bf3b143f90e4" />
 
 *Emberforge
 
-<img width="3838" height="2157" alt="image" src="https://github.com/user-attachments/assets/4e108ce4-fd53-4f5c-bdda-969222c026b4" />
+<img width="3834" height="2158" alt="2025-10-29-202822_hyprshot" src="https://github.com/user-attachments/assets/f29d0b0d-1c23-4b19-8ea5-877f46a27630" />
+
+* Arcadia
+
+<img width="3834" height="2160" alt="2025-10-29-201402_hyprshot" src="https://github.com/user-attachments/assets/4c50f4dc-62d2-4c54-b557-f22894fb26c7" />
+
+
 
