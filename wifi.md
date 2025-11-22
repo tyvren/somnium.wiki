@@ -21,5 +21,8 @@
 
 If you are having issues connecting to the network you used with nmcli during the setup after reaching the OS you will need to remove that saved connection:
 
-Verify the network is saved: nmcli connection show
-Delete the saved network: nmcli connection delete UUID
+Verify the network is saved: 
+* nmcli connection show
+
+Delete the saved network: 
+* nmcli connection delete UUID
