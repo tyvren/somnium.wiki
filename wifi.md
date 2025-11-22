@@ -17,3 +17,9 @@
 1. nmcli device wifi list - *shows available networks*
 2. nmcli device wifi connect SSID_NAME --ask - *connects to your network and prompts for password*
 3. enter your network password to connect to your network, once connected you can start the hyprnosis install
+
+
+If you are having issues connecting to the network you used with nmcli during the setup after reaching the OS you will need to remove that saved connection:
+
+Verify the network is saved: nmcli connection show
+Delete the saved network: nmcli connection delete UUID
