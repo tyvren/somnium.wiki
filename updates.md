@@ -1,5 +1,3 @@
-**Arch updates:**
-
 View best practices for arch system maintenance here: https://wiki.archlinux.org/title/System_maintenance#Upgrading_the_system
 
 **Arch** packages can be updated using sudo pacman -Syu or via the update menu.
