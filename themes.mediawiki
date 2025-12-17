@@ -4,28 +4,12 @@ The theme changer script which can be launched within the main menu or SUPER+T d
 
 To create a new theme: create a new folder within the themes directory and copy the layout of an existing theme to ensure they have the same file structure. When you're done making changes you can run the theme changer script (SUPER+T) to apply the updated configs.
 
-To remove a theme: delete the theme folder in the hyprnosis repo ~/.config/hyprnosis/themes
-
 
 *Hyprnosis
 
-<img width="3835" height="2161" alt="2025-10-29-202032_hyprshot" src="https://github.com/user-attachments/assets/0c326cb7-b27e-4eb6-9a76-f20db7a6835c" />
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/46b80c09-b13e-417b-974d-43fe65c74e82" />
 
-*Mocha
 
-<img width="3837" height="2161" alt="2025-10-29-202503_hyprshot" src="https://github.com/user-attachments/assets/921afd7a-1a43-426d-8091-387e32a12db3" />
-
-*Eden
-
-<img width="3841" height="2160" alt="2025-10-29-200924_hyprshot" src="https://github.com/user-attachments/assets/cd14c65a-23b2-4882-8a2e-bf3b143f90e4" />
-
-*Emberforge
-
-<img width="3834" height="2158" alt="2025-10-29-202822_hyprshot" src="https://github.com/user-attachments/assets/f29d0b0d-1c23-4b19-8ea5-877f46a27630" />
-
-* Arcadia
-
-<img width="3834" height="2160" alt="2025-10-29-201402_hyprshot" src="https://github.com/user-attachments/assets/4c50f4dc-62d2-4c54-b557-f22894fb26c7" />
 
 
 
