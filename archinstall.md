@@ -2,7 +2,7 @@ Using the archinstall script is the easiest way to set up a new arch system. The
 
 The full arch install guide can be found here: https://wiki.archlinux.org/title/Installation_guide
 
-Prerequisites: A bootable installer with the latest archiso image; **Secureboot must be disabled** in your UEFI. This is mandatory for systemd to be your bootloader.
+Prerequisites: A bootable installer with the latest archiso image; **Secureboot must be disabled** in your UEFI. This is mandatory for systemd to be your bootloader. https://wiki.archlinux.org/title/Unified_Extensible_Firmware_Interface/Secure_Boot
 
 1. Boot to the installer, once you hit the terminal type archinstall and hit enter to start the script
 
