@@ -1,4 +1,4 @@
-Using the archinstall script is the easiest way to set up a new arch system. There are many benefits to doing this part manually rather than using this script, but that's not the point of hyprnosis, which is to make it easy to get into using arch and hyprland. 
+Using the archinstall script is the easiest way to set up a new arch system. There are many benefits to doing this part manually rather than using this script, but that's not the point of somnium, which is to make it easy to get into using arch and hyprland. 
 
 The full arch install guide can be found here: https://wiki.archlinux.org/title/Installation_guide
 
@@ -9,7 +9,7 @@ Prerequisites: A bootable installer with the latest archiso image; **Secureboot 
 2. Select the options below for archinstall. Multilib repository is required for the hyprnosis script to work and is easiest to add now
 
 **Bootloader**
-*     Set to Systemd-boot - this should be default (and is necessary for hyprnosis functionality that uses systemd)
+*     Set to Systemd-boot - this should be default (necessary for somnium functionality that uses systemd)
 
 **Mirrors and Repositories**
 *     Region: choose your region
@@ -38,4 +38,4 @@ Prerequisites: A bootable installer with the latest archiso image; **Secureboot 
 
 3. Once prompted to chroot into the system you can select No, then reboot your system and log into arch with the user account you created during archinstall
 
-4. Follow the install or quickstart guide to install hyprnosis
+4. Follow the install or quickstart guide to install somnium
