@@ -4,7 +4,7 @@ View best practices for arch system maintenance here: https://wiki.archlinux.org
 
 **AUR** packages can be updated using yay -Syu or via the update menu.
 
-**Hyprnosis** updates can be run using the update menu. This will pull the latest from the repo and apply some config updates.
+**Somnium** updates can be run using the update menu. This will pull the latest from the repo and apply some config updates.
 
 
 **Common issues:**
