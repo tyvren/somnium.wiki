@@ -9,7 +9,7 @@ Prerequisites: A bootable installer with the latest archiso image; **Secureboot 
 2. Select the options below for archinstall. Multilib repository is required for the hyprnosis script to work and is easiest to add now
 
 **Bootloader**
-*     Set to Systemd-boot - this should be default (necessary for somnium functionality that uses systemd)
+*     Set to Limine
 
 **Mirrors and Repositories**
 *     Region: choose your region
